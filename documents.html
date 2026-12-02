@@ -2,13 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#004085">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SFW Invoice">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SFW Quotation and Invoice System - Sheets</title>
 <link rel="icon" href="favicon.ico?v=23" sizes="any">
 <link rel="icon" href="favicon-32x32.png?v=23" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon-16x16.png?v=23" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=23" sizes="180x180">
-<link rel="manifest" href="site.webmanifest?v=23">
+<link rel="manifest" href="site.webmanifest?v=33">
 <style>
 :root{--blue:#004085;--border:#d9e1e8;--muted:#64748b}
 *{box-sizing:border-box}
@@ -160,5 +163,6 @@ loadDocs();
 // Keep existing live refresh while avoiding replacement of an actively edited Paid Date input.
 setInterval(()=>{if(!document.activeElement?.matches('.paid-date,.paid-check'))loadDocs()},15000);
 </script>
+<script src="pwa-install.js?v=33" defer></script>
 </body>
 </html>

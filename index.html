@@ -3,11 +3,14 @@
 
 
 
-<!DOCTYPE html><html lang="si"><head>    <meta charset="UTF-8">    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <title>SFW Quotation and Invoice System</title>    <link rel="icon" href="favicon.ico?v=23" sizes="any">
+<!DOCTYPE html><html lang="si"><head>    <meta charset="UTF-8">    <meta name="theme-color" content="#004085">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SFW Invoice">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">    <title>SFW Quotation and Invoice System</title>    <link rel="icon" href="favicon.ico?v=23" sizes="any">
 <link rel="icon" href="favicon-32x32.png?v=23" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon-16x16.png?v=23" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=23" sizes="180x180">
-<link rel="manifest" href="site.webmanifest?v=23">    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>    <script src="image/html2pdf.bundle.min.js"></script>    <script src="cloud/cloud-client.js?v=18"></script>    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>    <style>
+<link rel="manifest" href="site.webmanifest?v=33">    <script src="image/qrcode-offline.js"></script>    <script src="image/html2pdf.bundle.min.js"></script>    <script src="cloud/cloud-client.js?v=18"></script>        <style>
         :root {
             --dark-blue: #004085;
             --light-gray: #e9ecef;
@@ -1173,7 +1176,7 @@
                     <button class="btn-img-del" onclick="deleteStamp()">Delete Image</button>
                 </div>
             </div>
-            <div class="bottom-btns">                <button class="print-btn" id="btn-print" onclick="triggerPDF()">🖨️ Print</button>
+            <div class="bottom-btns"><button type="button" id="sfw-install-app" class="dash-link" onclick="sfwInstallPWA()" title="Install SFW as an app on this device" style="background:#004085">⬇ Install App</button>                <button class="print-btn" id="btn-print" onclick="triggerPDF()">🖨️ Print</button>
                 <button type="button" class="draft-btn" id="btn-save-jpg" onclick="downloadCurrentDocumentJPG()" title="Save the current Quotation or Invoice as a JPG image">🖼️ Save JPG</button>
                 <button type="button" class="dash-link" id="btn-open-pdf" onclick="document.getElementById('in-open-pdf').click()" title="Open a previously saved Quotation or Invoice PDF for editing">📂 Open PDF</button>
                 <input type="file" id="in-open-pdf" accept="application/pdf,.pdf" style="display:none" onchange="openQuotationPDF(event)">
@@ -3768,5 +3771,6 @@
     }
 
 </script>
+<script src="pwa-install.js?v=33" defer></script>
 </body>
 </html>

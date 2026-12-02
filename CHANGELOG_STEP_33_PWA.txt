@@ -1,0 +1,8 @@
+STEP 33 — PWA
+- Manifest now standalone, relative start_url and scope support GitHub Pages root and subdirectory.
+- Added versioned, same-origin Service Worker for offline static app shell. Cloud APIs and requests with credentials are not cached.
+- Replaced remote QR dependency with local bundled offline-capable library (see THIRD_PARTY_NOTICES).
+- Removed remote html2canvas CDN dependency; bundled html2pdf has compatible canvas fallback.
+- Added Install App button and iOS installation guidance.
+- Added maskable app icons. Existing favicon/apple icon retained.
+- Existing Quotation/Invoice/DO business workflows and Cloud connector unchanged.
